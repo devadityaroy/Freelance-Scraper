@@ -1,0 +1,29 @@
+{
+  "name": "scout-local",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "npm run build && npm start",
+    "refresh": "node refresh-chennai.mjs && npm run build"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "6.0.1",
+    "@fontsource/instrument-serif": "5.3.1",
+    "esbuild": "0.28.0",
+    "fzstd": "0.1.1",
+    "hyparquet": "1.35.3",
+    "lucide-react": "1.96.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

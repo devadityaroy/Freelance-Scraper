@@ -1,0 +1,198 @@
+{
+  "biz": [
+    {
+      "name": "Sai Poorani Mami Mess",
+      "cat": 0,
+      "area": "Nanganallur, Chennai",
+      "address": "3rd Main Rd, Thillaiganga Nagar, Nanganallur, Chennai, Tamil Nadu 600061, India",
+      "phone": "+91 90877 22523",
+      "rating": 4.2,
+      "reviews": 1205,
+      "id": "ChIJ5Vkt_lVnUjoRqIBKfamXwJY",
+      "source": "https://magicpin.in/Chennai/Nanganallur/Restaurant/Sai-Poorani-Mami-Mess/store/1690978"
+    },
+    {
+      "name": "Vigor Fitness Studio",
+      "cat": 1,
+      "area": "Velachery, Chennai",
+      "address": "Door No.13, 1, Annai Theresa St, Annai Indira Nagar, Baby Nagar, Velachery, Chennai, Tamil Nadu 600042, India",
+      "phone": "+91 73057 54179",
+      "rating": 4.9,
+      "reviews": 574,
+      "id": "ChIJ7UtwuJtdUjoRSKB2XVBtWyY",
+      "website": "https://www.vigorfit.in",
+      "source": "https://www.vigorfit.in/purchase/memberships/velachery",
+      "email": "joinvigorfit@gmail.com"
+    },
+    {
+      "name": "Virtue Salon",
+      "cat": 2,
+      "area": "Anna Nagar, Chennai",
+      "address": "2nd floor, Tamilvanan Complex, AA-144, 3rd Ave, above IDFC Bank, AA Block, Shanthi Colony, Anna Nagar, Chennai, Tamil Nadu 600040, India",
+      "phone": "+91 77088 87778",
+      "rating": 4.9,
+      "reviews": 3607,
+      "id": "ChIJvQRf7dZlUjoRxyFPeK3CslI",
+      "website": "https://virtuesalons.com",
+      "source": "https://virtuesalons.com/branch/anna-nagar/",
+      "email": "virtuesalon.india@gmail.com"
+    },
+    {
+      "name": "Charvi Boutique",
+      "cat": 4,
+      "area": "Anna Nagar, Chennai",
+      "address": "Ah44, 4th Ave, Shanthi Colony, Anna Nagar, Chennai, Tamil Nadu 600040, India",
+      "phone": "+91 97919 03019",
+      "rating": 4.7,
+      "reviews": 1742,
+      "id": "ChIJ7ckGpx9kUjoRhuZkLK0Gy_8",
+      "website": "https://charviboutique.com",
+      "source": "https://charviboutique.com/",
+      "email": "admin@charviboutique.com"
+    },
+    {
+      "name": "Café Manana",
+      "cat": 6,
+      "area": "Anna Nagar East, Chennai",
+      "address": "38, 21st St, L Block, Annanagar East, Chennai, Tamil Nadu 600102, India",
+      "phone": "+91 73050 54611",
+      "rating": 4.4,
+      "reviews": 1562,
+      "id": "ChIJi5voK1BlUjoRkahFkW4FvBU",
+      "source": "https://magicpin.in/Chennai/Anna-Nagar-East/Restaurant/Cafe-Manana/store/16c3239"
+    },
+    {
+      "name": "Yash Dental",
+      "cat": 5,
+      "area": "Adyar, Chennai",
+      "address": "35, Kamaraj Ave 1st St, Venkata Rathnam Nagar Extension, Teachers Colony, Adyar, Chennai, Tamil Nadu 600020, India",
+      "phone": "+91 98400 83283",
+      "rating": 4.9,
+      "reviews": 1098,
+      "id": "ChIJxQX5iO1nUjoRN4NTdxUxx4M",
+      "source": "https://www.yashdental.com/",
+      "website": "https://www.yashdental.com/"
+    },
+    {
+      "name": "Kolam Gandhi Serviced Apartments",
+      "cat": 7,
+      "area": "Adyar, Chennai",
+      "address": "51, 1, Second Main Rd, Gandhi Nagar, Adyar, Chennai, Tamil Nadu 600020, India",
+      "phone": "+91 87544 15469",
+      "rating": 4.5,
+      "reviews": 535,
+      "id": "ChIJE5AFdOtnUjoRvXEL_yNNBD4"
+    },
+    {
+      "name": "Bhai Kadai",
+      "cat": 0,
+      "area": "Nanganallur, Chennai",
+      "address": "Old no: 14/1, New no: 8, Thillai Ganga Nagar 36th St, Nanganallur, Thillaiganga Nagar, Nanganallur, Chennai, Tamil Nadu 600061, India",
+      "phone": "+91 91765 14678",
+      "rating": 4,
+      "reviews": 3975,
+      "id": "ChIJHR2HV1ZnUjoRE9yJ6wamYds",
+      "source": "https://www.waze.com/live-map/directions/in/tn/chennai/bhai-kadai?to=place.ChIJHR2HV1ZnUjoRE9yJ6wamYds"
+    },
+    {
+      "name": "Sri Aishwarya Sarees",
+      "cat": 4,
+      "area": "Adyar, Chennai",
+      "address": "Old No 4/1, First Avenue, Indira Nagar, Adyar, Chennai, Tamil Nadu 600020, India",
+      "phone": "+91 44 4550 4474",
+      "rating": 4.6,
+      "reviews": 512,
+      "id": "ChIJO3_5v5JnUjoRQp3ZfkknJgg",
+      "website": "https://sriaishwaryasarees.com",
+      "source": "https://sriaishwaryasarees.com/contact-us/"
+    },
+    {
+      "name": "Adyar Bakery",
+      "cat": 3,
+      "id": "Adyar Bakery",
+      "area": "Nanganallur, Chennai",
+      "address": "Opposite JFA, 4th Main Road, Nanganallur, Chennai, Tamil Nadu, India",
+      "phone": "+91 44 4358 6241",
+      "source": "https://magicpin.in/Chennai/Nanganallur/Restaurant/Adyar-Bakery/store/88895"
+    },
+    {
+      "name": "Blume Café",
+      "cat": 6,
+      "id": "Blume Café",
+      "area": "Anna Nagar East, Chennai",
+      "address": "42, Third Avenue, Anna Nagar East, Chennai, Tamil Nadu, India",
+      "phone": "+91 73395 41680",
+      "source": "https://blumecafe.in/contact",
+      "email": "blume.chennai@gmail.com",
+      "website": "https://blumecafe.in"
+    },
+    {
+      "name": "Zeal Fitness Studio",
+      "cat": 1,
+      "id": "Zeal Fitness Studio",
+      "area": "Adyar, Chennai",
+      "address": "34, 1st Ave, Indira Nagar, Adyar, Chennai, Tamil Nadu, India",
+      "phone": "+91 98404 77881",
+      "source": "https://www.zealfitnessstudio.com/contact",
+      "email": "admin@zealfitness.in",
+      "website": "https://www.zealfitnessstudio.com"
+    },
+    {
+      "name": "Esthell Hotel",
+      "cat": 7,
+      "id": "Esthell Hotel",
+      "area": "Adyar, Chennai",
+      "address": "1, Besant Avenue Road, Padmanabha Nagar, Adyar, Chennai, Tamil Nadu, India",
+      "phone": "+91 75501 97774",
+      "source": "https://esthell.com/hotels-in-adyar/contact/",
+      "email": "reservations@esthell.com",
+      "website": "https://esthell.com"
+    },
+    {
+      "name": "RSR Park",
+      "cat": 0,
+      "id": "RSR Park",
+      "area": "Nanganallur, Chennai",
+      "address": "56/81, Thillaiganga Nagar, Nanganallur, Chennai, Tamil Nadu, India",
+      "phone": "+91 77087 15814",
+      "source": "https://rsrpark.com/contact.html",
+      "email": "rsrparkin1@gmail.com",
+      "website": "https://rsrpark.com"
+    }
+  ],
+  "posts": [
+    {
+      "name": "Responsive business website",
+      "author": "King Dinakaran",
+      "service": 0,
+      "summary": "A freelance developer is sought for a mobile-friendly business site with a focus on design and loading speed. The author asks for a portfolio by DM.",
+      "source": "https://www.linkedin.com/posts/king-dinakaran-a962012a0_websitedeveloper-webdevelopment-freelancer-activity-7501350996200263681-ye08",
+      "id": "https://www.linkedin.com/posts/king-dinakaran-a962012a0_websitedeveloper-webdevelopment-freelancer-activity-7501350996200263681-ye08",
+      "date": "2026-09-03",
+      "area": "Chennai, Tamil Nadu",
+      "post": true
+    },
+    {
+      "name": "Social media management partner",
+      "author": "Mukesh Kumar",
+      "service": 2,
+      "summary": "A Tamil Nadu agency or vendor is requested for strategy, reels, scheduling, profile updates and performance tracking. Contact through LinkedIn.",
+      "source": "https://www.linkedin.com/posts/mukesh-kumar-a337902a2_socialmediamanagement-digitalmarketing-activity-7495105927856074752-J77h",
+      "id": "https://www.linkedin.com/posts/mukesh-kumar-a337902a2_socialmediamanagement-digitalmarketing-activity-7495105927856074752-J77h",
+      "date": "2026-08-17",
+      "area": "Chennai, Tamil Nadu",
+      "post": true
+    },
+    {
+      "name": "UI design for property consulting",
+      "author": "r/chennaicity",
+      "service": 1,
+      "summary": "A Chennai designer was requested for a real estate website with price estimates and a path to book a consultation.",
+      "source": "https://www.reddit.com/r/chennaicity/comments/1p0s9p6",
+      "id": "https://www.reddit.com/r/chennaicity/comments/1p0s9p6",
+      "date": "2025-11-18",
+      "area": "Chennai, Tamil Nadu",
+      "post": true
+    }
+  ]
+}
